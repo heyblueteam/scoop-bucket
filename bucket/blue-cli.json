@@ -1,19 +1,19 @@
 {
-    "version": "0.14.0",
+    "version": "0.14.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/heyblueteam/cli/releases/download/v0.14.0/blue_windows_amd64.zip",
+            "url": "https://github.com/heyblueteam/cli/releases/download/v0.14.1/blue_windows_amd64.zip",
             "bin": [
                 "blue.exe"
             ],
-            "hash": "7b36d332a6be13b4320b8e6b9509fd5b945daf2634e7562680dc6e8b34f882e0"
+            "hash": "c1d91afabab3e8ef75061f210324ed104c2382b43b0687825945e1684413bb00"
         },
         "arm64": {
-            "url": "https://github.com/heyblueteam/cli/releases/download/v0.14.0/blue_windows_arm64.zip",
+            "url": "https://github.com/heyblueteam/cli/releases/download/v0.14.1/blue_windows_arm64.zip",
             "bin": [
                 "blue.exe"
             ],
-            "hash": "e4449e0072600b72cd943b6890c23794154b55496cfa8afb354d1478d6bc2469"
+            "hash": "6ec4b4fafe5a40f99f9a8632ee5ab356d3291284820dc743a3c65034f47a897f"
         }
     },
     "homepage": "https://blue.app",
